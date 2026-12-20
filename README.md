@@ -1,6 +1,12 @@
 # Resume Parser Project
 
-A Python project for parsing resumes and comparing their content with a job description using an AI model.
+A Python project that analyzes a resume against a company's job description using an AI model.
+
+## How It Works
+
+Paste the job description (JD) for a company into the `job_description` section of `resume_parser.py`. The project then reads resume PDF files from the `resumes` folder, sends the resume and JD to a Groq AI model, and compares the candidate's profile with the role requirements.
+
+The project helps identify matching skills and experience, missing requirements, and possible improvements for the resume based on the selected company and role.
 
 ## Requirements
 
